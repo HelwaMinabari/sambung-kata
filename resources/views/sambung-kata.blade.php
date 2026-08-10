@@ -51,14 +51,14 @@
                     type="button" 
                     class="flex-1 py-2.5 px-4 text-xs sm:text-sm font-bold uppercase tracking-wider rounded-xl transition-all duration-200 bg-cyan-500 text-slate-950 shadow-lg shadow-cyan-500/25 ring-2 ring-cyan-400 cursor-pointer"
                 >
-                    AWALAN (Prefix)
+                    AWALAN
                 </button>
                 <button 
                     id="modeAkhiranBtn" 
                     type="button" 
                     class="flex-1 py-2.5 px-4 text-xs sm:text-sm font-semibold uppercase tracking-wider rounded-xl transition-all duration-200 bg-slate-900/80 text-slate-400 hover:text-slate-200 hover:bg-slate-800/80 border border-slate-800 cursor-pointer"
                 >
-                    AKHIRAN (Suffix)
+                    AKHIRAN
                 </button>
             </div>
 
@@ -129,7 +129,7 @@
             <!-- Result Header / Active Mode Bar -->
             <div class="flex items-center justify-between px-1 mb-3">
                 <div id="modeIndicator" class="text-[11px] font-semibold text-cyan-400 tracking-wider uppercase flex items-center gap-1.5">
-                    MODE AWALAN (STARTS WITH)
+                    MODE AWALAN
                 </div>
                 <span id="resultsCountBadge" class="px-2.5 py-1 text-xs font-semibold rounded-full bg-slate-800/90 text-slate-400 border border-slate-700/50">
                     Siap mencari
@@ -148,9 +148,9 @@
                     Ketik kombinasi huruf di kolom pencarian di atas untuk menemukan kata secara <span class="text-cyan-400 font-semibold">real-time</span>.
                 </p>
                 <div class="mt-4 flex items-center gap-3 text-xs text-slate-500">
-                    <span class="flex items-center gap-1"><kbd class="px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-300 font-mono">AWALAN</kbd> startsWith</span>
+                    <span class="flex items-center gap-1"><kbd class="px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-300 font-mono">AWALAN</kbd></span>
                     <span>•</span>
-                    <span class="flex items-center gap-1"><kbd class="px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-300 font-mono">AKHIRAN</kbd> endsWith</span>
+                    <span class="flex items-center gap-1"><kbd class="px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-300 font-mono">AKHIRAN</kbd></span>
                 </div>
             </div>
 

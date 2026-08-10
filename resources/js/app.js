@@ -112,7 +112,7 @@ function updateModeUI() {
         modeAkhiranBtn.className = 'flex-1 py-2.5 px-4 text-xs sm:text-sm font-semibold uppercase tracking-wider rounded-xl transition-all duration-200 bg-slate-900/80 text-slate-400 hover:text-slate-200 hover:bg-slate-800/80 border border-slate-800';
         
         if (modeIndicator) {
-            modeIndicator.textContent = 'MODE AWALAN (STARTS WITH)';
+            modeIndicator.textContent = 'MODE AWALAN';
             modeIndicator.className = 'text-[11px] font-semibold text-cyan-400 tracking-wider uppercase flex items-center gap-1.5';
         }
         searchInput.placeholder = 'Ketik huruf awalan... (contoh: xe, nt, ia)';
@@ -122,7 +122,7 @@ function updateModeUI() {
         modeAwalanBtn.className = 'flex-1 py-2.5 px-4 text-xs sm:text-sm font-semibold uppercase tracking-wider rounded-xl transition-all duration-200 bg-slate-900/80 text-slate-400 hover:text-slate-200 hover:bg-slate-800/80 border border-slate-800';
         
         if (modeIndicator) {
-            modeIndicator.textContent = 'MODE AKHIRAN (ENDS WITH)';
+            modeIndicator.textContent = 'MODE AKHIRAN';
             modeIndicator.className = 'text-[11px] font-semibold text-amber-400 tracking-wider uppercase flex items-center gap-1.5';
         }
         searchInput.placeholder = 'Ketik huruf akhiran... (contoh: isme, logi, fobia)';
